@@ -17,6 +17,21 @@
   type: article
   volume: '751'
   year: '2027'
+- authors: Zahra Alizadeh, Yue-Wen Fang, M. R. Mohammadizadeh
+  doi: 10.1103/x8sc-pv5m
+  doi_url: https://doi.org/10.1103/x8sc-pv5m
+  free_full_text_source: arXiv
+  free_full_text_url: https://arxiv.org/pdf/2611.07989
+  journal: Physical Review B
+  key: alizadeh_pressure_2026
+  link: https://link.aps.org/doi/10.1103/x8sc-pv5m
+  month: dec
+  sort_date: 202612
+  sort_month: 12
+  sort_year: 2026
+  title: 'Pressure-induced phase transition and superconducting properties of LiPdH₂: A first-principles study'
+  type: article
+  year: '2026'
 - authors: Zhao Pan, Yue-Wen Fang, Mengqi Ye, Xiaoming Shi, Weibin Song, Xi Shen, Shuai Xu, Jin Liu, Xubin Ye, Chen-Yan Ma, Tianyu Li, Yihang Guo, Houbing Huang, Xiaomei Qin, Nianpeng Lu, Yao Shen, Kuijuan Jin, Richeng Yu, Xianran Xing, Youwen Long
   doi: 10.1021/jacs.6c17201
   doi_url: https://doi.org/10.1021/jacs.6c17201

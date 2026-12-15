@@ -34,3 +34,7 @@
 10.1088/1402-4896/acd7b3:
   free_full_text_url: "https://arxiv.org/pdf/2305.13549"
   free_full_text_source: arXiv
+
+# Crossref flattens the <sub> markup to "LiPdH 2 :"; restore the formula.
+10.1103/x8sc-pv5m:
+  title: "Pressure-induced phase transition and superconducting properties of LiPdH₂: A first-principles study"
