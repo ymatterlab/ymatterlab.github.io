@@ -287,46 +287,6 @@ a {
   margin: 0;
 }
 
-/* Fixed-size frame: the static SVG and the 3Dmol canvas are stacked layers, so
-   swapping one for the other never changes the layout. */
-.crystal-viewer {
-  position: relative;
-  overflow: hidden;
-  width: 80%;
-  height: min(302px, 32vw);
-  min-height: 210px;
-  border: var(--rule);
-  border-radius: var(--radius);
-  background: radial-gradient(circle at 30% 30%, rgba(15,118,110,0.13), rgba(246,248,245,0.96));
-}
-
-.crystal-static,
-.crystal-canvas {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-
-.crystal-static {
-  padding: var(--space-4);
-  object-fit: contain;
-  transition: opacity 300ms ease;
-}
-
-.crystal-canvas {
-  opacity: 0;
-  transition: opacity 300ms ease;
-}
-
-.crystal-viewer[data-state="interactive"] .crystal-canvas {
-  opacity: 1;
-}
-
-.crystal-viewer[data-state="interactive"] .crystal-static {
-  opacity: 0;
-}
-
 .structure-caption {
   width: 80%;
   margin: var(--space-3) 0 0;
@@ -1410,11 +1370,6 @@ a {
     min-height: auto;
   }
 
-  .crystal-viewer {
-    width: 70%;
-    height: 250px;
-  }
-
 .research-intro,
 .research-method-grid {
     grid-template-columns: 1fr;
@@ -1501,12 +1456,6 @@ a {
 
   .weather-card-heading {
     display: grid;
-  }
-
-  .crystal-viewer {
-    width: 100%;
-    height: 220px;
-    min-height: 190px;
   }
 
   .structure-caption {
@@ -2683,4 +2632,26 @@ a {
     align-items: flex-start;
     flex-direction: column;
   }
+}
+
+/* Hero visual: INMA 2026 cover rendered with Ycrystal. */
+.hero-cover img {
+  display: block;
+  width: min(100%, 440px);
+  height: auto;
+}
+
+.hero-cover .structure-caption {
+  max-width: 440px;
+}
+
+@media (max-width: 900px) {
+  .hero-cover img {
+    width: min(78%, 380px);
+  }
+}
+
+.hero-cover .render-credit {
+  display: block;
+  margin-top: var(--space-2);
 }

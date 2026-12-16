@@ -16,15 +16,6 @@
 }
 .skip-link:focus { transform: translateY(0); }
 .tool-list a { text-decoration: underline; text-underline-offset: .15em; }
-[data-rotation-toggle] {
-  margin-top: .5rem;
-  padding: .4rem .8rem;
-  color: #0b2340;
-  background: #fff;
-  border: 1px solid #5b6665;
-  border-radius: .35rem;
-  cursor: pointer;
-}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {

@@ -280,8 +280,8 @@ content:
     - name: copy_aria_label_primary_pages
       label: Aria label primary pages
       type: string
-    - name: copy_structure_description
-      label: Hero structure description (screen readers)
+    - name: copy_cover_alt
+      label: Hero image alt text (screen readers)
       type: text
     - name: copy_href_https_www_csic_es_en
       label: Href https www csic es en
@@ -343,8 +343,8 @@ content:
     - name: copy_publications
       label: Publications
       type: string
-    - name: copy_structure_caption
-      label: Hero structure caption
+    - name: copy_cover_caption
+      label: Hero image caption
       type: text
       description: Markdown and inline HTML supported.
     - name: copy_what_we_do

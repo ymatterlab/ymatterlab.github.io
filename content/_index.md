@@ -102,8 +102,6 @@ copy:
   path_images_sponsors_res_webp: /images/sponsors/RES.webp
   path_images_sponsors_miciu_aei_jpg: /images/sponsors/MICIU-AEI.jpg
   copy_aria_label_primary_pages: Primary pages
-  copy_structure_description: 'Ball model of cubic SrTiO3 perovskite, a block of 2 × 2 × 2 unit cells: strontium
-    (green) on the cell corners, titanium (blue) at the cell centres and oxygen (red) at the face centres.'
   copy_href_https_www_csic_es_en: https://www.csic.es/en
   copy_aria_label_visit_csic: Visit CSIC
   copy_alt_mciu_csic: MCIU CSIC
@@ -132,8 +130,12 @@ copy:
   copy_alt_miciu_aei: MICIU AEI
   copy_research: Research
   copy_publications: Publications
-  copy_structure_caption: '<strong>SrTiO<sub>3</sub></strong>, cubic perovskite (2 × 2 × 2 cells): Sr green,
-    Ti blue, O red.'
+  copy_cover_alt: 'Three crystal structures studied by the lab: the hydrogen cage of the superconductor LaH10 with
+    lanthanum atoms inside (top), PbTiO3 with arrows showing its ferroelectric polarization (bottom left), and corner-sharing
+    ScF3 octahedra with arrows showing the rotations behind its negative thermal expansion (bottom right).'
+  copy_cover_caption: '<strong>Superconductivity</strong> in LaH<sub>10</sub> (top), <strong>ferroelectricity</strong>
+    in PbTiO<sub>3</sub> (bottom left) and <strong>negative thermal expansion</strong> in ScF<sub>3</sub> (bottom right).
+    <span class="render-credit">Rendered with <a href="https://github.com/ymatterlab/ycrystal">Ycrystal</a>, our open-source renderer.</span>'
   copy_what_we_do: What we do
   copy_research_areas: Research Areas
   copy_explore_our_research: Explore our research

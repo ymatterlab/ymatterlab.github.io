@@ -145,8 +145,8 @@ NODE_PATH=/tmp/ymatter-a11y/node_modules AUDIT_BASE=http://127.0.0.1:8767 \
 
 The eight main pages passed automated axe WCAG 2.1 A/AA checks during this update.
 Keyboard skip/focus, filter states and reduced-motion/pause controls were checked
-in Chrome. The viewer test used a local 3Dmol stub; external widgets were blocked
-in the audit. Check the real 3D viewer, maps and badges manually before production.
+in Chrome. External widgets were blocked in the audit. Check maps and badges
+manually before production.
 Automated checks alone do not establish full WCAG conformance.
 
 Contrast changes: ORCID icons `#a6ce39` → `#5c7918`; ResearchGate icons `#00a98f`
