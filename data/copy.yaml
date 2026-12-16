@@ -283,5 +283,3 @@ weather:
   sunglasses_optional: Sunglasses optional
 accessibility:
   skip: Skip to main content
-  pause: Pause rotation
-  resume: Resume rotation
